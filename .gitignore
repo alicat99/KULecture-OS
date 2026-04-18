@@ -1,0 +1,4 @@
+png_exports
+text_exports/*/*
+**/*.pdf
+**/*.docx
